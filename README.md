@@ -1,12 +1,13 @@
 # Airfoils
-An Airfoil Library created using the [AirfoilEditor](https://github.com/jxjo/AirfoilEditor) based on [Xoptfoil2](https://github.com/jxjo/Xoptfoil2)
+An airfoil library created with the [AirfoilEditor](https://github.com/jxjo/AirfoilEditor), based on [Xoptfoil2](https://github.com/jxjo/Xoptfoil2)
 
-#### F3B/F3F
+#### F3F/F3B
 - [JX-GS3](JX-GS)    *Airfoil family for high speed F3F slope gliders*
 - [JX-GT3](JX-GT)    *All-round F3F/F3B airfoil family focusing on slope gliders*
-- [JX-GP4](JX-GP)    *F3F/F3B airfoil family focusing on slope gliders in medium to low conditions*
+- [JX-GP4](JX-GP)    *F3F/F3B airfoil family focusing on slope gliders in medium to light conditions*
 
 #### Multi Purpose
+- [JX-MT](JX-MT)    *Airfoil family for small, fast 60-inch slope gliders*
 - [JX-ST](JX-ST)    *Airfoil family for dynamic flying of wings with higher wing loading and aspect ratio*
 
 #### Flying Planks
