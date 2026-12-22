@@ -56,7 +56,11 @@ The 4 airfoils scaled to their corresponding position with a wing.
 The suffix number in the airfoil name indicate the suggested chord position along the wing span. 
 If, for example, JX-GT3-100 is taken as the airfoil at root of wing having a chord of 240mm, then JS-G3-50 is placed at the wing section having a chord of 50% - that is 120mm.
 
-The airfoils can be 'blended' - e.g. using the [AirfoilEditor](https://github.com/jxjo/AirfoilEditor) - to create intermediate airfoils: Blending JX-GT3-100 with 50% JX-GT3-60 will result in the new airfoil JX-GT3-80. The polar of such a blended airfoil will be relative between the polars of its parent airfoils without lost of aerodynamic properties. 
+The airfoils can be 'blended' - e.g. using the [AirfoilEditor](https://github.com/jxjo/AirfoilEditor) - to create intermediate airfoils: Blending JX-GT3-100 with 50% JX-GT3-60 will result in the new airfoil JX-GT3-80. The polar of such a blended airfoil will be relative between the polars of its parent airfoils without lost of aerodynamic properties.
+
+For convenience, ready-blended airfoils from JX-GT3-150 to JX-GT3-30 in steps of 10 are available in the [blended directory](blended).
+
+
 
 ### Airfoils of the Family  
 
